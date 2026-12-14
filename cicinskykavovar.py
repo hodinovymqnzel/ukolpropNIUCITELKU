@@ -23,7 +23,7 @@ while True:
 
 
     while True:
-        print("V peněžence máte:", celek, "kč")
+        print("V peněžence máš:", celek, "kč")
         druh = int(input("Zadejte číslo nápoje: "))
 
         cena = 0
@@ -47,7 +47,7 @@ while True:
                 continue
 
         if celek < cena:
-            print("Nedostatek penězků! Chybí ti ještě:", cena - celek, "kč")
+            print("Nedostatek peněz! Chybí ti ještě:", cena - celek, "kč")
             doplatek = int(input("Hoď tam ještě minci nebo 0 pro zrušení: "))
             if doplatek in mince:
                 celek += doplatek
